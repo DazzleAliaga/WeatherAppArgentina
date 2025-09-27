@@ -18,3 +18,7 @@ Una aplicación web simple para consultar el clima de ciudades argentinas.
 ## Ciudades soportadas
 
 Buenos Aires, Córdoba, Rosario, Mendoza, La Plata, San Miguel de Tucumán, Mar del Plata, Salta, Santa Fe, San Juan, Resistencia, Neuquén, Santiago del Estero, Corrientes, Posadas, Bahía Blanca, Paraná, Formosa.
+
+Este proyecto se uso usando Amazon Q
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/df75ccc1-78ee-46cd-b8d1-f075cf1423aa" />

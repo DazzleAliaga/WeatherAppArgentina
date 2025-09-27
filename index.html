@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima Argentina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Clima Argentina</h1>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Ingresa una ciudad argentina...">
+            <button onclick="getWeather()">Buscar</button>
+        </div>
+        <div id="weather-info" class="weather-info hidden">
+            <h2 id="city-name"></h2>
+            <div class="temperature" id="temperature"></div>
+            <div class="description" id="description"></div>
+            <div class="details">
+                <span>Humedad: <span id="humidity"></span>%</span>
+                <span>Viento: <span id="wind"></span> km/h</span>
+            </div>
+        </div>
+        <div id="error" class="error hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
